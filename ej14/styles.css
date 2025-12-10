@@ -1,0 +1,17 @@
+#cards {
+     display:flex; 
+     justify-content:center;
+      gap:12px; 
+      flex-wrap:wrap;
+     }
+.poke {
+     width:160px;
+      border:1px solid #ddd; 
+      padding:8px; text-align:center;
+       border-radius:8px;
+     }
+.poke img {
+     width:96px; 
+     height:96px;
+      object-fit:contain; 
+    }
